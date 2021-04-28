@@ -85,3 +85,34 @@ const h1style = { padding:0}
 
 <h1 style={h1style}> titel </h1>
 ```
+
+### .map
+
+.map zorgt ervoor dat van een javascript array een lijst wordt gemaakt.
+
+```js
+const lijst = [vis, boter, melk]
+const lijst = () => {
+return(
+<div>
+    lijst.map((lijstElement) => (
+     <p> {lijstElement}</p>
+</div>
+))}
+```
+
+Als bovenstaande code is gemaakt in een bestand genaamd lijst.js, dan moet ik deze binnenhalen op bijvoorbeeld de index.html pagina. Dit doe ik dan met
+
+`import Lijst from '/components/lijst' `
+
+Een object uit een array heeft een unieke key nodig. Daar kun je een id voor gebruiken of de naam zelf als deze niet dubbel gebruikt worden.
+Dat doe je zo:
+
+```js
+<p key={lijst.id}> </p>
+
+```
+
+Dan moet in de array ook een `id: nummer` gegeven worden aan elk object.
+
+Arrays wil je overal kunnen bereiken. Je zet e array dan niet meer in lijst.js, daar zet je alleen de functie voor de lijst neer. De array zelf zet je in app.js.
