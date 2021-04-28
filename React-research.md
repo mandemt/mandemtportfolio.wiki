@@ -1,5 +1,6 @@
 ## React
 
+bron: https://www.youtube.com/watch?v=w7ejDZ8SWv8
 
 React runt in de browser. Een normale server stuurt aangevraagde bestanden naar de client. 
 Met react bouw je een single page app, alle javascript code die gestuurd wordt, wordt ingeladen door de browser in plaats van de server. Dit zorgt voor een hogere snelheid.
